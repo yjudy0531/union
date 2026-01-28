@@ -1,8 +1,6 @@
-// TODO: Create class name utility function
-// - Merge Tailwind CSS classes
-// - Handle conditional classes
-// - Use clsx or similar library
+import { clsx, type ClassValue } from "clsx"
+import { twMerge } from "tailwind-merge"
 
-export function cn() {
-  return null;
+export function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs))
 }

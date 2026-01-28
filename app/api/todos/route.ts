@@ -1,24 +1,26 @@
-// TODO: Create todos API route handler
-// - GET: Fetch today's todos for user
-// - POST: Create new todo
-// - PUT: Update todo (complete/uncomplete)
-// - DELETE: Delete todo
-// - Filter by today's date
-// - Verify user ownership
-// - Return appropriate responses
+import { NextRequest, NextResponse } from "next/server";
 
-export async function GET(request: Request) {
-  return null;
+export async function GET(request: NextRequest) {
+  return NextResponse.json({
+    items: [],
+    message: "Todos list placeholder",
+  });
 }
 
-export async function POST(request: Request) {
-  return null;
+export async function POST(request: NextRequest) {
+  return NextResponse.json({
+    message: "Create todo placeholder",
+  });
 }
 
-export async function PUT(request: Request) {
-  return null;
+export async function PUT(request: NextRequest) {
+  return NextResponse.json({
+    message: "Update todo placeholder",
+  });
 }
 
-export async function DELETE(request: Request) {
-  return null;
+export async function DELETE(request: NextRequest) {
+  return NextResponse.json({
+    message: "Delete todo placeholder",
+  });
 }

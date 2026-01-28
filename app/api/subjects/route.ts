@@ -1,14 +1,14 @@
-// TODO: Create subjects API route handler
-// - GET: Fetch user's subjects
-// - POST: Create new subject
-// - Verify authentication
-// - Validate input data
-// - Return appropriate responses
+import { NextRequest, NextResponse } from "next/server";
 
-export async function GET(request: Request) {
-  return null;
+export async function GET(request: NextRequest) {
+  return NextResponse.json({
+    items: [],
+    message: "Subjects list placeholder",
+  });
 }
 
-export async function POST(request: Request) {
-  return null;
+export async function POST(request: NextRequest) {
+  return NextResponse.json({
+    message: "Create subject placeholder",
+  });
 }

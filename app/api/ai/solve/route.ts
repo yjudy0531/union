@@ -1,10 +1,9 @@
-// TODO: Create AI problem solving API route handler
-// - POST: Accept problem text input
-// - Call OpenAI API for problem solving
-// - Handle API errors
-// - Return solution and explanation
-// - Verify authentication
+import { NextResponse } from "next/server";
 
 export async function POST(request: Request) {
-  return null;
+  return NextResponse.json({
+    success: true,
+    solution: "AI solve endpoint is ready.",
+    explanation: "This is a placeholder response before AI integration."
+  });
 }

@@ -1,0 +1,23 @@
+---
+description: Exclude tmp-v0 backup sources from build/dev work
+alwaysApply: true
+---
+
+# Ignore `tmp-v0/` (backup-only sources)
+
+- `tmp-v0/` is **backup/reference code only**.
+- **Do not** modify, refactor, or “fix” code inside `tmp-v0/` as part of feature development.
+- **Do not** rely on imports from `tmp-v0/` in production code.
+- When scanning the codebase for build issues, dependency lists, or type errors, **exclude `tmp-v0/`**.
+
+## Build/Typecheck rule
+
+- Ensure build/typecheck does not include `tmp-v0/`.
+- In this repo, `tsconfig.json` must keep `tmp-v0` in `exclude`.
+
+## Next.js App Router caveat (important)
+
+- Next.js route discovery can be affected by **directories named `app/`** even if TypeScript excludes them.
+- Therefore, inside `tmp-v0/`, do **not** keep a folder literally named `app/`.
+- Use `tmp-v0/_app/` (or `app_backup/`) instead.
+

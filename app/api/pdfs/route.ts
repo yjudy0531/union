@@ -1,15 +1,8 @@
-// TODO: Create PDFs API route handler
-// - GET: Fetch PDFs for a folder
-// - POST: Upload PDF to Supabase Storage
-// - Verify user owns the folder
-// - Handle file upload
-// - Store metadata in database
-// - Return appropriate responses
+import { NextRequest, NextResponse } from "next/server";
 
-export async function GET(request: Request) {
-  return null;
-}
-
-export async function POST(request: Request) {
-  return null;
+export async function GET(request: NextRequest) {
+  return NextResponse.json({
+    items: [],
+    message: "PDF list placeholder",
+  });
 }

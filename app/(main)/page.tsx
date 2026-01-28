@@ -1,10 +1,7 @@
-// TODO: Create subject list page (home page)
-// - Fetch user's subjects from database
-// - Display subject cards/list
-// - Include "Create Subject" button/link
-// - Link to individual subject pages
-// - Link to Today To-Do and AI Tools
+// This page redirects to the main dashboard
+// The actual dashboard is at app/page.tsx
+import { redirect } from "next/navigation"
 
-export default function HomePage() {
-  return null;
+export default function MainPage() {
+  redirect("/")
 }
