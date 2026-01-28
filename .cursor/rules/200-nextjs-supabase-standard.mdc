@@ -1,0 +1,45 @@
+---
+alwaysApply: true
+---
+# Next.js + Supabase Standard Rules – Union
+
+## 1. Framework Rules
+- Use Next.js App Router only
+- No Pages Router
+- No deprecated APIs
+
+## 2. Supabase Usage
+- Supabase is the single backend solution:
+  - Auth
+  - PostgreSQL database
+  - Storage (PDF files)
+- Do NOT introduce:
+  - Prisma
+  - Firebase
+  - Custom backend servers
+
+## 3. Data Access Pattern
+- Supabase client should be initialized in:
+  - `lib/supabase/client.ts`
+- No direct DB logic inside UI components
+- Use server components or server actions where appropriate
+
+## 4. Auth Rules
+- Supabase Auth only
+- User identity is derived from Supabase session
+- Do not implement custom auth logic
+
+## 5. AI Integration Rules (Phase 2)
+- AI features must:
+  - Be API-based
+  - Be stateless (request → response)
+- No background jobs
+- No vector databases
+- No embeddings unless explicitly requested
+
+## 6. Environment Variables
+- All secrets must be accessed via `process.env`
+- No hardcoded keys
+- Provide `.env.example` when needed
+
+If a request violates this stack, explain the conflict clearly.

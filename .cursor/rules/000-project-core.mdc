@@ -1,0 +1,42 @@
+---
+alwaysApply: true
+---
+# Project Core Rules – Union
+
+## 1. Source of Truth
+- This project must strictly follow:
+  - `PRD.md` (Product Requirements Document)
+  - `FLOW.md` (User Flow & Screen Flow)
+- If there is any ambiguity, PRD.md takes priority over assumptions.
+
+## 2. Scope Control
+- Only features explicitly defined in PRD.md are allowed.
+- Do NOT add:
+  - Extra pages
+  - Extra API routes
+  - Extra AI features
+  - Experimental optimizations
+- Phase 1 and Phase 2 must be clearly separated.
+
+## 3. Phase Rules
+- Phase 1:
+  - Subject-based material management
+  - PDF upload & listing
+  - Today’s To-Do CRUD
+- Phase 2:
+  - Text-based AI summary
+  - AI problem solving (simple API-based)
+
+No feature crossing between phases is allowed.
+
+## 4. Architecture Principles
+- Framework: Next.js App Router
+- Backend: Supabase (Auth, DB, Storage)
+- AI: Simple external API usage only (no custom ML)
+
+## 5. Output Expectations
+- Prefer clarity over abstraction.
+- Generate code that a junior developer can understand.
+- Avoid over-engineering.
+
+If a requested task violates these rules, explain why and stop.

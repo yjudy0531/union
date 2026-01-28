@@ -1,0 +1,40 @@
+---
+alwaysApply: true
+---
+# Frontend Style & UI Rules – Union
+
+## 1. Platform 기준
+- Target platform: **Web (Desktop-first)**
+- Do NOT design mobile-first layouts.
+- Horizontal (wide) layouts are preferred.
+
+## 2. UI Philosophy
+- Educational productivity tool
+- Clean, minimal, low visual noise
+- Avoid animations unless they add clarity
+
+## 3. Component Rules
+- Use reusable components where possible.
+- Split by domain, not by page:
+  - components/ui → buttons, inputs, modals
+  - components/domain → subject, todo, material
+
+## 4. Styling Rules
+- Tailwind CSS only
+- No inline styles
+- No custom CSS files unless absolutely required
+
+## 5. Page Structure (App Router)
+- Use route groups for clarity:
+  - (auth)
+  - (dashboard)
+- Each page should:
+  - Have a single responsibility
+  - Match a step in FLOW.md
+
+## 6. Code Style
+- Prefer explicit variable names
+- Avoid deeply nested JSX
+- Keep files short and readable
+
+If UI decisions are unclear, choose the simpler option.
